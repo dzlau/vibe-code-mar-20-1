@@ -16,6 +16,19 @@ export default function Home() {
       <p style={{ fontSize: "1.25rem", color: "#666" }}>
         Get started by editing <code>src/app/page.tsx</code>
       </p>
+      <header
+        style={{
+          marginTop: "auto",
+          padding: "2rem",
+          borderTop: "1px solid #eaeaea",
+          width: "100%",
+          textAlign: "center",
+        }}
+      >
+        <h2 style={{ fontSize: "1.5rem", color: "#333" }}>
+          Built with Next.js
+        </h2>
+      </header>
     </main>
   );
 }
